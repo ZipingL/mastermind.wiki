@@ -1,3 +1,3 @@
 Welcome to the mastermind wiki!
 
-[[Gollum|go.pdf]]
+[[Gollum|https://github.com/ZipingL/mastermind/GameProject.pdf]]
